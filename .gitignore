@@ -1,0 +1,27 @@
+# Markdown docs (internal/personal)
+*.md
+!README.md
+
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+*.log
+
+# Runtime state files
+last_run_cost.txt
+last_run_discord.txt
+last_review.txt
+pending_review.json
+economic_news_db.json
+
+# Neo4j backup (contains graph state — commit manually if needed)
+neo4j-backup-seed-v1.json
+
+# macOS
+.DS_Store
